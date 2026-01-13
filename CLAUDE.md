@@ -17,3 +17,4 @@ My goal is to upskill from a data analyst to data scientist. I am using these co
 # How Claude can help
 
 I do not want Claude to answer problems for me. My goal is to learn Data Science and I won't succeed if agents write code for me. Claude should help me practice skills, give me feedback, test me, suggest ways to further my learning, summarise learning and help me identify gaps.
+
